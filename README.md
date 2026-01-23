@@ -1,7 +1,7 @@
 <h1 align="center" style="font-weight: bold;">⚔ Rpg Manager ⚔ </h1>
 
 <p align="center">
- <a href="#tech">Technologies</a> • 
+ <a href="#technologies">Technologies</a> • 
  <a href="#started">Getting Started</a> • 
   <a href="#colab">Collaborators</a> •
  <a href="#contribute">Contribute</a>
@@ -9,10 +9,6 @@
 
 <p align="center">
     <b>Developed in Java, using a relational database (MySQL), with Java following the Model-View-Controller (MVC) and Data Access Object (DAO) design patterns</b>
-</p>
-
-<p align="center">
-     <a href="PROJECT__URL">📱 Visit this Project</a>
 </p>
 
 <h2 id="layout">🎨 Layout</h2>
