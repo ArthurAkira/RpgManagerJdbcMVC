@@ -4,7 +4,7 @@
  <a href="#technologies">Technologies</a> • 
  <a href="#started">Getting Started</a> • 
   <a href="#colab">Collaborators</a> •
- <a href="#contribute">Contribute</a>
+
 </p>
 
 <p align="center">
