@@ -54,8 +54,7 @@
 
 
 <h2 id="colab">🤝 Collaborators</h2>
-
-Special thank you for all people that contributed for this project.
+Special thank you for all people that helped developing this project.
 
 <table>
     <tr>
