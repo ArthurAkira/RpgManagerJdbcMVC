@@ -18,8 +18,8 @@
 <h2 id="layout">🎨 Layout</h2>
 
 <p align="center">
-    <img src="../.example/example1.png" alt="Image Example" width="400px">
-    <img src="../.example/example2.png" alt="Image Example" width="400px">
+    <img src="example/example1.png" alt="Image Example" width="400px">
+    <img src="example/example2.png" alt="Image Example" width="400px">
 </p>
 
 <h2 id="technologies">💻 Technologies/patterns</h2>
