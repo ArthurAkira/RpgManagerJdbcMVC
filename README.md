@@ -1,7 +1,7 @@
 <h1 align="center" style="font-weight: bold;">⚔ Rpg Manager ⚔ </h1>
 
 <p align="center">
- <a href="#technologies">Technologies</a> • 
+ • <a href="#technologies">Technologies</a> • 
  <a href="#started">Getting Started</a> • 
   <a href="#colab">Collaborators</a> •
 
