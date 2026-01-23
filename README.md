@@ -37,8 +37,8 @@ Here you describe how to run your project locally
 
 Here you list all prerequisites necessary for running your project. For example:
 
-- [Java](https://github.com/)
-- [mySql/XAMPP](https://github.com)
+- [Java](https://www.java.com/pt-BR/)
+- [mySql/XAMPP](https://www.apachefriends.org/pt_br/index.html)
 
 
 <h2 id="colab">🤝 Collaborators</h2>
