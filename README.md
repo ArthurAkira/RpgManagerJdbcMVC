@@ -27,14 +27,30 @@
 
 <h2 id="started">🚀 Getting started</h2>
 
-Here you describe how to run your project locally
-
 <h3>Prerequisites</h3>
-
-Here you list all prerequisites necessary for running your project. For example:
 
 - [Java](https://www.java.com/pt-BR/)
 - [mySql/XAMPP](https://www.apachefriends.org/pt_br/index.html)
+
+<h3>Installation Steps</h3>
+
+1. **Install Java and MySQL/XAMPP**
+   - Download and install Java from the official website
+   - Download and install XAMPP which includes MySQL
+
+2. **Setup the Database**
+   - Start XAMPP and enable MySQL
+   - Open phpMyAdmin at `http://localhost/phpmyadmin`
+   - Create a new database for the RPG Manager application
+
+3. **Configure Database Connection**
+   - Update the database credentials in `src/dao/ConexaoMySql.java`
+   - Set the correct database name, username, and password
+
+4. **Run the Application**
+   - Open the project in your IDE (IntelliJ IDEA, Eclipse, etc.)
+   - Compile and run `src/Main.java`
+   - The application will load with the database connection
 
 
 <h2 id="colab">🤝 Collaborators</h2>
