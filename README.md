@@ -39,14 +39,14 @@
 2. Create the database using phpMyAdmin  
 3. Configure database credentials in `src/dao/ConexaoMySql.java`  
 4. Run `src/Main.java` in your IDE  
-
+<br>
+<br>
 <hr>
 <br>
 <br>
 
 <p align="center">🇧🇷 PORTUGUÊS</p>
-<br>
-<br>
+
 
 <p align="center">
  • <a href="#technologies-pt">Tecnologias</a> • 
