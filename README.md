@@ -41,8 +41,12 @@
 4. Run `src/Main.java` in your IDE  
 
 <hr>
+<br>
+<br>
 
 <p align="center">🇧🇷 PORTUGUÊS</p>
+<br>
+<br>
 
 <p align="center">
  • <a href="#technologies-pt">Tecnologias</a> • 
