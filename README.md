@@ -58,6 +58,13 @@
     <b>Desenvolvido em Java, utilizando banco de dados relacional (MySQL), seguindo os padrões de projeto Model-View-Controller (MVC) e Data Access Object (DAO)</b>
 </p>
 
+<h2 id="layout">🎨 Layout</h2>
+
+<p align="center">
+    <img src="example/example1.png" alt="Example Image" width="400px">
+    <img src="example/example2.png" alt="Example Image" width="400px">
+</p>
+
 <h2 id="technologies-pt">💻 Tecnologias / Padrões</h2>
 
 - Java  
