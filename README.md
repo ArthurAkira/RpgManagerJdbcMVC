@@ -81,7 +81,7 @@
   <tr>
     <td align="center">
       <a href="https://github.com/ArthurAkira">
-        <img src="https://avatars.githubusercontent.com/u/00000000?v=4" width="100px" alt="Arthur"/><br>
+        <img src="https://avatars.githubusercontent.com/u/86850481?v=4" width="100px" alt="Arthur Setani"/><br>
         <sub><b>Arthur</b></sub>
       </a>
     </td>
